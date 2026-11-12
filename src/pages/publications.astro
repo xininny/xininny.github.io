@@ -39,12 +39,15 @@ const papers = [
 		venue:
 			"In Proceedings of the 32nd ACM Conference on Computer and Communications Security (CCS'25)",
 		year: 2025,
+		url: 'https://dl.acm.org/doi/10.1145/3719027.3765085',
 		bibtex: `@inproceedings{aptstudy-ccs25,
   author = {Yuldoshkhujaev, Shakhzod and Jeon, Mijin and Kim, Doowon and Nikiforakis, Nick and Koo, Hyungjoon},
-  title = {A Decade-long Landscape of Advanced Persistent Threats: Longitudinal Analysis and Global Trends (To appear)},
+  title = {A Decade-long Landscape of Advanced Persistent Threats: Longitudinal Analysis and Global Trends},
   year = {2025},
   month = oct,
   publisher = {ACM},
+  doi = {10.1145/3719027.3765085},
+  url = {https://dl.acm.org/doi/10.1145/3719027.3765085},
   booktitle = {Proceedings of the 32nd ACM Conference on Computer and Communications Security (CCS'25)},
   keywords = {APT, landscape, logitudinal analysis, global trends},
   location = {Taiwan},
@@ -89,6 +92,11 @@ const papers = [
 						{p.venue}, <span class="year">{p.year}</span>
 					</p>
 					<div class="p-actions">
+						{p.url && (
+							<a class="btn" href={p.url} target="_blank" rel="noopener">
+								Paper
+							</a>
+						)}
 						<button class="btn bib-toggle" data-i={i}>BibTeX</button>
 					</div>
 					<pre class="bibtex" id={`bib-${i}`} hidden>{p.bibtex}</pre>
@@ -115,7 +123,10 @@ const papers = [
 		.p-authors .me { color: var(--text-strong); font-weight: 700; }
 		.p-venue { margin: 0 0 0.8rem; font-size: 0.9rem; color: var(--muted); font-style: italic; }
 		.p-venue .year { font-style: normal; }
+		.p-actions { display: flex; gap: 0.5rem; }
 		.btn {
+			display: inline-block;
+			text-decoration: none;
 			font: inherit;
 			font-size: 0.82rem;
 			cursor: pointer;

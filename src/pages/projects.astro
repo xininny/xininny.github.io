@@ -3,7 +3,40 @@ import PageLayout from '../layouts/PageLayout.astro';
 import ProfileCard from '../components/ProfileCard.astro';
 import { SITE_TITLE } from '../consts';
 
-const projects = [
+type Project = {
+	year: string;
+	title: string;
+	tagline: string;
+	description: string;
+	technologies: string[];
+	logo?: string;
+	website?: string;
+	webStore?: string;
+	github?: string;
+};
+
+const projects: Project[] = [
+	{
+		year: '2026',
+		title: 'PinPoint',
+		tagline: 'Research Website · ACSAC 2026',
+		description:
+			'Result visualizer for PinPoint, which localizes vulnerable code in binaries even after the vulnerable function has been inlined. A static site browses the search results, and a serverless function serves them from a private Hugging Face dataset.',
+		technologies: ['JavaScript', 'HTML', 'CSS', 'Python', 'Vercel'],
+		website: 'https://pinpoint-inlining.vercel.app/',
+		github: 'https://github.com/SecAI-Lab/pinpoint-frontend',
+	},
+	{
+		year: '2025',
+		title: 'APT Map',
+		tagline: 'Web Application · Frontend, Backend',
+		description:
+			'An interactive world map of a decade of APT activity from our ACM CCS 2025 study, covering 603 threat groups across 154 countries. Data refreshes from the source GitHub dataset.',
+		technologies: ['React', 'JavaScript', 'Flask'],
+		logo: '/image/projects/apt-map-logo.svg',
+		website: 'https://lngt-apt-study-map.vercel.app/',
+		github: 'https://github.com/xininny/APT',
+	},
 	{
 		year: '2024',
 		title: 'QR Reader & Generator',
@@ -59,7 +92,11 @@ const projects = [
 			projects.map((p) => (
 				<article class="proj card">
 					<header class="p-head">
-						<img class="logo" src={p.logo} alt={`${p.title} logo`} width="40" height="40" />
+						{p.logo ? (
+								<img class="logo" src={p.logo} alt={`${p.title} logo`} width="40" height="40" />
+							) : (
+								<span class="logo logo-fallback" aria-hidden="true">{p.title.charAt(0)}</span>
+							)}
 						<div class="p-headtext">
 							<h2 class="p-title">{p.title}</h2>
 							<p class="p-tagline">{p.tagline}</p>
@@ -70,10 +107,15 @@ const projects = [
 					<div class="p-foot">
 						<div class="p-tech">
 							{p.technologies.map((t) => (
-								<span class="nt nt-gray">{t}</span>
+								<span class="chip">{t}</span>
 							))}
 						</div>
 						<div class="p-links">
+							{p.website && (
+								<a href={p.website} target="_blank" rel="noopener" class="p-link">
+									Website ↗
+								</a>
+							)}
 							{p.github && (
 								<a href={p.github} target="_blank" rel="noopener" class="p-link">
 									GitHub ↗
@@ -105,6 +147,13 @@ const projects = [
 			background: var(--bg-secondary);
 			flex-shrink: 0;
 		}
+		.logo-fallback {
+			display: grid;
+			place-items: center;
+			font-size: 0.85rem;
+			font-weight: 700;
+			color: var(--muted);
+		}
 		.p-headtext { flex: 1; min-width: 0; }
 		.p-title { margin: 0; font-size: 1.1rem; }
 		.p-tagline { margin: 0.05rem 0 0; font-size: 0.82rem; color: var(--muted); }
@@ -117,7 +166,7 @@ const projects = [
 			justify-content: space-between;
 			gap: 0.6rem;
 		}
-		.p-tech { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+		.p-tech { display: flex; flex-wrap: wrap; row-gap: 0.2rem; }
 		.p-links { display: flex; gap: 0.9rem; }
 		.p-link { font-size: 0.85rem; font-weight: 500; white-space: nowrap; }
 	</style>

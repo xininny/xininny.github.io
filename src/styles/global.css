@@ -145,6 +145,20 @@ hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
 .nt-pink   { background: var(--nt-pink-bg);   color: var(--nt-pink-fg); }
 .nt-red    { background: var(--nt-red-bg);    color: var(--nt-red-fg); }
 
+.chip {
+	font-family: var(--font-mono);
+	font-size: 0.74rem;
+	line-height: 1.6;
+	color: var(--muted);
+	white-space: nowrap;
+}
+.chip + .chip::before {
+	content: '/';
+	padding: 0 0.5em;
+	color: var(--faint);
+	opacity: 0.7;
+}
+
 .container {
 	width: 100%;
 	max-width: 1080px;

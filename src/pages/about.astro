@@ -3,44 +3,140 @@ import PageLayout from '../layouts/PageLayout.astro';
 import ProfileCard from '../components/ProfileCard.astro';
 import { PROFILE, SITE_TITLE } from '../consts';
 
+type Link = { label: string; href: string };
+
 const education = [
 	{
-		degree: 'Master',
-		institution: 'Sungkyunkwan University',
-		period: '2025 – 2027',
-		major: 'Computer Science and Engineering (SecAI Lab)',
+		period: 'Mar 2025 – Feb 2027',
+		note: 'Expected',
+		title: 'M.S. in Computer Science and Engineering',
+		org: 'Sungkyunkwan University · SecAI Lab',
 	},
 	{
-		degree: 'Bachelor',
-		institution: 'The Catholic University of Korea',
-		period: '2021 – 2025',
-		major: 'Computer Science and Information Engineering',
+		period: 'Mar 2021 – Feb 2025',
+		title: 'B.S. in Computer Science and Information Engineering',
+		org: 'The Catholic University of Korea',
 	},
 ];
 
 const experience = [
 	{
+		period: 'Jul 2024 – Feb 2025',
 		title: 'Undergraduate Research Intern',
-		company: 'SecAI Lab, Sungkyunkwan University',
-		location: 'Seoul, South Korea',
-		period: 'July 2024 – March 2025',
+		org: 'SecAI Lab, Sungkyunkwan University · Seoul, South Korea',
 	},
 ];
 
-const projects = [
-	{ year: '2024', title: 'QR Reader & Generator', role: 'Frontend', tech: ['HTML', 'CSS'] },
-	{ year: '2024', title: 'SecQR', role: 'Frontend & Backend', tech: ['HTML', 'CSS', 'Flask'] },
-	{ year: '2024', title: 'Share-it', role: 'Frontend', tech: ['React', 'JavaScript'] },
-	{ year: '2023', title: 'GaRiDa', role: 'Frontend & Backend', tech: ['Flutter', 'Python', 'FastAPI', 'Docker'] },
+const awards = [
+	{
+		period: 'Nov 2025',
+		title: 'Excellence Award, AI-based Vulnerability Discovery System Competition',
+		org: 'IT Platform Security Research Society',
+	},
+	{
+		period: 'Oct 2025',
+		title: 'Distinguished Paper Award, ACM CCS 2025',
+		org: 'ACM SIGSAC',
+	},
 ];
 
-const skills: Record<string, string[]> = {
-	Programming: ['JavaScript', 'TypeScript', 'Python', 'Java', 'C++'],
-	Frontend: ['React', 'Next.js', 'HTML/CSS', 'Emotion', 'Styled Components'],
-	Backend: ['Node.js', 'REST APIs', 'Database Design'],
-	'Tools & Platforms': ['Git', 'VS Code', 'Notion API', 'Vercel', 'GitHub'],
-	Research: ['Academic Writing', 'Data Analysis', 'Literature Review'],
-};
+const research: {
+	period: string;
+	title: string;
+	subtitle: string;
+	badges: string[];
+	tech: string[];
+	links?: Link[];
+}[] = [
+	{
+		period: 'Aug 2025 – Oct 2026',
+		title: 'PinPoint',
+		subtitle: 'Localizing vulnerabilities under function inlining',
+		badges: ['ACSAC 2026', 'First author'],
+		tech: ['Binary Analysis', 'Code Similarity'],
+		links: [
+			{ label: 'Paper', href: '/publications' },
+			{ label: 'Website', href: 'https://pinpoint-inlining.vercel.app/' },
+		],
+	},
+	{
+		period: 'Apr 2025 – Nov 2025',
+		title: 'CodeMind',
+		subtitle: 'Natural-language descriptions for assembly code',
+		badges: ['Excellence Award'],
+		tech: ['Transformer', 'RAG', 'LLM', 'IDA Pro'],
+	},
+	{
+		period: 'Jul 2024 – Oct 2025',
+		title: 'A Decade-long Landscape of APTs',
+		subtitle: 'LLM-based analysis of threat reports',
+		badges: ['ACM CCS 2025', 'Distinguished Paper', 'Second author'],
+		tech: ['GPT-4', 'Threat Intelligence', 'React', 'Flask'],
+		links: [
+			{ label: 'Paper', href: 'https://dl.acm.org/doi/10.1145/3719027.3765085' },
+			{ label: 'APT Map', href: 'https://lngt-apt-study-map.vercel.app/' },
+		],
+	},
+	{
+		period: 'Jul 2024 – Feb 2025',
+		title: 'Function Boundary Detection',
+		subtitle: 'Finding where functions start and end in binaries',
+		badges: ['Research Intern'],
+		tech: ['RoBERTa', 'Hugging Face', 'Python'],
+	},
+];
+
+const projects: {
+	period: string;
+	title: string;
+	role: string;
+	tech: string[];
+	links?: Link[];
+}[] = [
+	{
+		period: '2024',
+		title: 'QR Reader & Generator',
+		role: 'Development & release',
+		tech: ['JavaScript', 'Chrome Extension'],
+		links: [
+			{
+				label: 'Store',
+				href: 'https://chromewebstore.google.com/detail/qr-reader-generator/ijpcbkmfaeepjimbaadgiafalbakolmg',
+			},
+			{ label: 'GitHub', href: 'https://github.com/xininny/QR-Reader-Generator' },
+		],
+	},
+	{
+		period: '2024',
+		title: 'SecQR',
+		role: 'Frontend & backend',
+		tech: ['JavaScript', 'Flask', 'Python'],
+		links: [{ label: 'GitHub', href: 'https://github.com/xininny/SecQR' }],
+	},
+	{
+		period: '2024',
+		title: 'Share-it',
+		role: 'Frontend',
+		tech: ['React', 'JavaScript'],
+		links: [{ label: 'GitHub', href: 'https://github.com/xininny/Share-it-frontend' }],
+	},
+	{
+		period: '2023',
+		title: 'GaRiDa',
+		role: 'Frontend & backend',
+		tech: ['Flutter', 'Python', 'FastAPI', 'Docker'],
+		links: [{ label: 'GitHub', href: 'https://github.com/orgs/i4-AI-for-Security/repositories' }],
+	},
+];
+
+const activities = [
+	{ period: 'Jul 2024 – Aug 2024', title: 'SK AI Data Academy (Intermediate)' },
+	{ period: 'Jul 2023 – Nov 2023', title: 'KISIA AI Security Technology Development Program (Privacy Track)' },
+	{ period: 'May 2023 – Jun 2023', title: 'NAVER boostcourse BEYOND AI BASIC Coaching Study' },
+	{ period: 'Feb 2021', title: 'Samsung Life SFP Financial Academy' },
+];
+
+const isExternal = (href: string) => href.startsWith('http');
 ---
 
 <PageLayout title={`About · ${SITE_TITLE}`} description="Mijin Jeon, Security Engineer">
@@ -51,15 +147,15 @@ const skills: Record<string, string[]> = {
 	<section class="intro">
 		<p>
 			I am a Master&rsquo;s student in Computer Science and Engineering at
-			Sungkyunkwan University (SecAI Lab), conducting research at the intersection of
-			cybersecurity and artificial intelligence. Currently, my work focuses on binary
-			reversing and its applications in security analysis.
+			Sungkyunkwan University (SecAI Lab). My research applies AI to binary analysis and
+			vulnerability detection, with a current focus on localizing vulnerable code in
+			binaries where function inlining blurs function boundaries.
 		</p>
 	</section>
 
 	<section class="basic card">
 		<h2 class="person">Mijin Jeon</h2>
-		<p class="line"><span class="k">Current</span> Master&rsquo;s Student</p>
+		<p class="line"><span class="k">Current</span> Master&rsquo;s Student, SecAI Lab</p>
 		<p class="line"><span class="k">Email</span> <a href={`mailto:${PROFILE.email}`}>{PROFILE.email}</a></p>
 	</section>
 
@@ -67,13 +163,15 @@ const skills: Record<string, string[]> = {
 		<h2 class="s-title">Education</h2>
 		{
 			education.map((e) => (
-				<div class="row">
-					<div class="row-main">
-						<span class="row-title">{e.degree}</span>
-						<span class="row-sub">{e.institution}</span>
-						<span class="row-desc">{e.major}</span>
+				<div class="entry">
+					<span class="when">
+						{e.period}
+						{e.note && <span class="when-note">{e.note}</span>}
+					</span>
+					<div class="what">
+						<span class="e-title">{e.title}</span>
+						<span class="e-org">{e.org}</span>
 					</div>
-					<span class="row-period">{e.period}</span>
 				</div>
 			))
 		}
@@ -83,14 +181,49 @@ const skills: Record<string, string[]> = {
 		<h2 class="s-title">Experience</h2>
 		{
 			experience.map((e) => (
-				<div class="row">
-					<div class="row-main">
-						<span class="row-title">{e.title}</span>
-						<span class="row-sub">{e.company}</span>
-						<span class="row-desc">{e.location}</span>
+				<div class="entry">
+					<span class="when">{e.period}</span>
+					<div class="what">
+						<span class="e-title">{e.title}</span>
+						<span class="e-org">{e.org}</span>
 					</div>
-					<span class="row-period">{e.period}</span>
 				</div>
+			))
+		}
+	</section>
+
+	<section class="cv-section">
+		<h2 class="s-title">Research</h2>
+		{
+			research.map((r) => (
+				<article class="entry">
+					<span class="when">{r.period}</span>
+					<div class="what">
+						<h3 class="e-title big">{r.title}</h3>
+						<span class="e-sub">{r.subtitle}</span>
+						<div class="badges">
+							{r.badges.map((b) => (
+								<span class="badge">{b}</span>
+							))}
+						</div>
+						<div class="e-foot">
+							<div class="tech">
+								{r.tech.map((t) => (
+									<span class="chip">{t}</span>
+								))}
+							</div>
+							{r.links && (
+								<div class="links">
+									{r.links.map((l) => (
+										<a href={l.href} target={isExternal(l.href) ? '_blank' : undefined} rel={isExternal(l.href) ? 'noopener' : undefined}>
+											{l.label} ↗
+										</a>
+									))}
+								</div>
+							)}
+						</div>
+					</div>
+				</article>
 			))
 		}
 	</section>
@@ -99,76 +232,122 @@ const skills: Record<string, string[]> = {
 		<h2 class="s-title">Projects</h2>
 		{
 			projects.map((p) => (
-				<div class="row">
-					<div class="row-main">
-						<span class="row-title">
-							{p.title} <span class="role">· {p.role}</span>
-						</span>
-						<div class="tech">
-							{p.tech.map((t) => (
-								<span class="nt nt-gray">{t}</span>
-							))}
+				<article class="entry">
+					<span class="when">{p.period}</span>
+					<div class="what">
+						<h3 class="e-title big">{p.title}</h3>
+						<span class="e-sub">{p.role}</span>
+						<div class="e-foot">
+							<div class="tech">
+								{p.tech.map((t) => (
+									<span class="chip">{t}</span>
+								))}
+							</div>
+							{p.links && (
+								<div class="links">
+									{p.links.map((l) => (
+										<a href={l.href} target="_blank" rel="noopener">
+											{l.label} ↗
+										</a>
+									))}
+								</div>
+							)}
 						</div>
 					</div>
-					<span class="row-period">{p.year}</span>
+				</article>
+			))
+		}
+	</section>
+
+	<section class="cv-section">
+		<h2 class="s-title">Awards</h2>
+		{
+			awards.map((e) => (
+				<div class="entry">
+					<span class="when">{e.period}</span>
+					<div class="what">
+						<span class="e-title">{e.title}</span>
+						<span class="e-org">{e.org}</span>
+					</div>
 				</div>
 			))
 		}
 	</section>
 
 	<section class="cv-section">
-		<h2 class="s-title">Skills</h2>
-		<div class="skills">
-			{
-				Object.entries(skills).map(([cat, items]) => (
-					<div class="skill-row">
-						<span class="skill-cat">{cat}</span>
-						<div class="skill-tags">
-							{items.map((s) => (
-								<span class="nt nt-gray">{s}</span>
-							))}
-						</div>
+		<h2 class="s-title">Activities &amp; Training</h2>
+		{
+			activities.map((e) => (
+				<div class="entry compact">
+					<span class="when">{e.period}</span>
+					<div class="what">
+						<span class="e-title">{e.title}</span>
 					</div>
-				))
-			}
-		</div>
+				</div>
+			))
+		}
 	</section>
 
 	<style>
 		.page-title { margin: 0 0 1.2rem; }
 		.intro { font-size: 1rem; line-height: 1.75; color: var(--text); margin-bottom: 2rem; }
 		.intro p { margin: 0; }
-		.basic { padding: 1.1rem 1.2rem; margin-bottom: 2rem; }
+		.basic { padding: 1.1rem 1.2rem; margin-bottom: 2.4rem; }
 		.person { margin: 0 0 0.6rem; font-size: 1.3rem; }
 		.line { margin: 0.15rem 0; font-size: 0.92rem; color: var(--text); }
-		.line .k { display: inline-block; width: 70px; color: var(--faint); }
-		.cv-section { margin-bottom: 2rem; }
+		.line .k { display: inline-block; width: 80px; color: var(--faint); }
+		.cv-section { margin-bottom: 2.6rem; }
 		.s-title {
 			font-size: 1.1rem;
-			margin: 0 0 0.9rem;
+			margin: 0 0 0.4rem;
 			padding-bottom: 0.4rem;
 			border-bottom: 1px solid var(--border);
 		}
-		.row {
-			display: flex;
-			justify-content: space-between;
-			gap: 1rem;
-			padding: 0.55rem 0;
+		.entry {
+			display: grid;
+			grid-template-columns: 150px 1fr;
+			gap: 1.2rem;
+			padding: 0.9rem 0;
 		}
-		.row-main { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
-		.row-title { font-weight: 600; color: var(--text-strong); font-size: 0.98rem; }
-		.role { font-weight: 400; color: var(--muted); }
-		.row-sub { color: var(--muted); font-size: 0.9rem; }
-		.row-desc { color: var(--faint); font-size: 0.85rem; }
-		.row-period { color: var(--faint); font-size: 0.85rem; white-space: nowrap; }
-		.tech { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.3rem; }
-		.skills { display: grid; gap: 0.8rem; }
-		.skill-row { display: flex; gap: 1rem; align-items: baseline; }
-		.skill-cat { flex-shrink: 0; width: 130px; color: var(--muted); font-size: 0.9rem; font-weight: 600; }
-		.skill-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+		.entry + .entry { border-top: 1px dashed var(--border); }
+		.entry.compact { padding: 0.55rem 0; }
+		.when {
+			color: var(--faint);
+			font-size: 0.82rem;
+			line-height: 1.6;
+			padding-top: 0.1rem;
+			font-variant-numeric: tabular-nums;
+		}
+		.when-note { display: block; font-size: 0.75rem; }
+		.what { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
+		.e-title { margin: 0; font-weight: 600; color: var(--text-strong); font-size: 0.97rem; line-height: 1.45; }
+		.e-title.big { font-size: 1.05rem; }
+		.e-sub { color: var(--muted); font-size: 0.9rem; }
+		.e-org { color: var(--muted); font-size: 0.88rem; }
+		.badges { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.35rem; }
+		.badge {
+			font-size: 0.72rem;
+			font-weight: 600;
+			padding: 0.08rem 0.45rem;
+			border-radius: 4px;
+			background: var(--nt-purple-bg);
+			color: var(--nt-purple-fg);
+			white-space: nowrap;
+		}
+		.e-foot {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			justify-content: space-between;
+			gap: 0.5rem 1rem;
+			margin-top: 0.6rem;
+		}
+		.tech { display: flex; flex-wrap: wrap; align-items: center; row-gap: 0.2rem; }
+		.links { display: flex; gap: 0.9rem; }
+		.links a { font-size: 0.85rem; font-weight: 500; white-space: nowrap; }
 		@media (max-width: 560px) {
-			.skill-row { flex-direction: column; gap: 0.35rem; }
-			.skill-cat { width: auto; }
+			.entry { grid-template-columns: 1fr; gap: 0.3rem; }
+			.when-note { display: inline; margin-left: 0.3rem; }
 		}
 	</style>
 </PageLayout>
