@@ -4,6 +4,7 @@ description: "파이썬은 동적 타입 바인딩 언어이다."
 pubDate: 2024-02-19
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 ## **1. 자료형**

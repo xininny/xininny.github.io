@@ -4,6 +4,7 @@ description: "파이썬은 조건부분의 결과값(불린값)이 True인지 Fa
 pubDate: 2024-02-27
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 ## **1. while 반복문**

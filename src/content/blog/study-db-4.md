@@ -4,6 +4,7 @@ description: "데이터 검색(SELECT FROM WHERE)      SELECT  : 최종으로 �
 pubDate: 2024-05-23
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. SQL 데이터 조작문

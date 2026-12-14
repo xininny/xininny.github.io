@@ -4,17 +4,18 @@ description: "데이터 모델 : 데이터를 설명하기 위한 개념 모음 
 pubDate: 2024-05-30
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터베이스와 현실 설계
 
-![image.png](/images/study-db-11/0164.png)
+![image.png](../../assets/study-db-11/0164.png)
 
-![image.png](/images/study-db-11/0165.png)
+![image.png](../../assets/study-db-11/0165.png)
 
 ## 2. 데이터 모델의 개념
 
-![image.png](/images/study-db-11/0166.png)
+![image.png](../../assets/study-db-11/0166.png)
 
 - 데이터 모델 : 데이터를 설명하기 위한 개념 모음
 - 스키마 : 주어진 데이터 모델을 사용하여 특정 데이터 컬렉션에 대한 설명
@@ -63,14 +64,14 @@ category: "✏️ Study"
 - E-R 다이어그램
     - 레이블(Label) : 관계의 사상, 원소 수를 표현(1:1, 1:M, N:M)
         
-        ![image.png](/images/study-db-11/0167.png)
+        ![image.png](../../assets/study-db-11/0167.png)
         
 - E-R 모델 : 적은 노력으로 쉽게 배울 수 있고, 전문가가 아니어도 이해하기 쉬움
     - 자연어 보다 좀 더 정형적이고, 구현에 독립적
     - E-R 모델링은 데이터베이스 설계를 위한 그래픽 표기법
 - Entity
     
-    ![image.png](/images/study-db-11/0168.png)
+    ![image.png](../../assets/study-db-11/0168.png)
     
     - 다른 개체와 구별할 수 있는 실제 개체
     - 개체는 일련의 속성을 사용하여 설명
@@ -93,7 +94,7 @@ category: "✏️ Study"
 - Specialization(위에서 아래) & Generalization(아래에서 위)
 - 까마귀 발(Crow-feet) 표기법
     
-    ![image.png](/images/study-db-11/0169.png)
+    ![image.png](../../assets/study-db-11/0169.png)
     
 
 ## 6.객체 지향 데이터 모델
@@ -109,7 +110,7 @@ category: "✏️ Study"
     - 다중 상속 : 여러 개의 상위 클래스로부터 속성과 메서드를 상속받는 것
 - 복합 객체(CompositeObject)
     
-    ![image.png](/images/study-db-11/0170.png)
+    ![image.png](../../assets/study-db-11/0170.png)
     
     - 시스템에서 기본으로 제공하지 않는 사용자 정의 클래스(팀)를 도메인으로 하는 속성(소속팀)을 가진 객체
     - 속성 값으로 다른 객체를 참조하며 IS-PART-OF 관계가 성립

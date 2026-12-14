@@ -4,6 +4,7 @@ description: "데이터베이스에 저장된 데이터(조직 내에 여러 사
 pubDate: 2024-05-29
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터베이스 보안
@@ -49,9 +50,9 @@ category: "✏️ Study"
 - Granting of Privileges (권한 부여)
     
     
-    ![image.png](/images/study-db-10/0162.png)
+    ![image.png](../../assets/study-db-10/0162.png)
     
-    ![image.png](/images/study-db-10/0163.png)
+    ![image.png](../../assets/study-db-10/0163.png)
     
     - 한 사용자에서 다른 사용자로 권한이 전달되는 과정은 권한 그래프로 나타낼 수 있음
     - 이 그래프의 노드는 사용자

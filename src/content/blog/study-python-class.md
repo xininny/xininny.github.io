@@ -4,6 +4,7 @@ description: "클래스(class)란 실세계의 것을 모델링해 속성(attri
 pubDate: 2024-03-01
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 ## **1. 용어 정리**

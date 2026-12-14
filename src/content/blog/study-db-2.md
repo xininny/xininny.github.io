@@ -4,6 +4,7 @@ description: "파일시스템의문제점      데이터 중복성 : 한 시스�
 pubDate: 2024-05-21
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. DBMS의 발전 배경
@@ -22,9 +23,9 @@ category: "✏️ Study"
 
 ## 2. DBMS의 정의
 
-![image.png](/images/study-db-2/0183.png)
+![image.png](../../assets/study-db-2/0183.png)
 
-![image.png](/images/study-db-2/0184.png)
+![image.png](../../assets/study-db-2/0184.png)
 
 - DBMS : 데이터의 종속성과 중복성의 문제를 해결하기 위해 데이터베이스를 공용할 수 있도록 관리하는 시스템 소프트웨어
 

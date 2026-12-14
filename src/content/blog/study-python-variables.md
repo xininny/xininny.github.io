@@ -4,6 +4,7 @@ description: "컴퓨터는 사용하는 데이터를 주기억장치에 보관�
 pubDate: 2024-02-15
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 컴퓨터는 사용하는 데이터를 주기억장치에 보관해서 사용한다.

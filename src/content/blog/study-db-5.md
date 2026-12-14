@@ -4,6 +4,7 @@ description: "쿼리는 관계 인스턴스에 적용되며 쿼리 결과도 관
 pubDate: 2024-05-24
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 관계 대수 개념
@@ -55,7 +56,7 @@ category: "✏️ Study"
         - 중복된 결과는 제거
 - Join (⨝)
     
-    ![image.png](/images/study-db-5/0187.png)
+    ![image.png](../../assets/study-db-5/0187.png)
     
     - R ⨝c S=σc(R XS) (카티션 프로덕트, SELECT로 구성 가능 ⇒ 복합 연산자)
     - c는 Condition(조건)이고 Θ(<, >, =, <> 등) 비교 연산자가 들어갈 수 있음
@@ -73,6 +74,6 @@ category: "✏️ Study"
 
 ## 3. 정리
 
-![image.png](/images/study-db-5/0188.png)
+![image.png](../../assets/study-db-5/0188.png)
 
-![image.png](/images/study-db-5/0189.png)
+![image.png](../../assets/study-db-5/0189.png)

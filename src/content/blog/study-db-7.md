@@ -4,6 +4,7 @@ description: "SELECT절 : 관계 대수의 project 연산에 해당"
 pubDate: 2024-05-26
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. Basic SQL Query

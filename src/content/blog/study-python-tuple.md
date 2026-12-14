@@ -4,6 +4,7 @@ description: "튜플은 리스트와 유사하지만 중요한 차이점은 한 
 pubDate: 2024-02-22
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 튜플은 리스트와 유사하지만 중요한 차이점은 한 번 선언된 튜플의 요소는 수정, 추가, 삭제가 불가능하다는 것이다.

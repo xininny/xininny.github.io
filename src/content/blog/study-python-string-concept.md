@@ -4,6 +4,7 @@ description: "큰 따옴표 또는 작은 따옴표로 문자열를 사용할 
 pubDate: 2024-02-24
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 ## **1. 문자열 생성**

@@ -4,6 +4,7 @@ description: "문자열 연산은 리스트 연산과 유사하다."
 pubDate: 2024-02-25
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 문자열 연산은 리스트 연산과 유사하다.
@@ -95,7 +96,7 @@ upper( ) : **대문자**로 변경된 새로운 문자열 반환
 
 lower( ) : **소문자**로 변경된 새로운 문자열 반환
 
-![string2.png](/images/study-python-string-operator/0003.png)
+![string2.png](../../assets/study-python-string-operator/0003.png)
 
 ## **4. 빈칸 정리 메쏘드**
 

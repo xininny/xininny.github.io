@@ -4,11 +4,12 @@ description: "Relation : Schema, Instance      Schema : 속성의 이름, 타입
 pubDate: 2024-05-22
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 관계 데이터 모델
 
-![image.png](/images/study-db-3/0185.png)
+![image.png](../../assets/study-db-3/0185.png)
 
 - Relation : Schema, Instance
     - Schema : 속성의 이름, 타입, 각 컬럼, 무결성 제약 조건이라고명세
@@ -36,7 +37,7 @@ category: "✏️ Study"
 
 ## 4. 데이터베이스 키
 
-![image.png](/images/study-db-3/0186.png)
+![image.png](../../assets/study-db-3/0186.png)
 
 - 릴레이션 키 : 각 투플을 고유하게 식별할 수 있는 하나 이상의 애트리뷰트들의 모임
 - 슈퍼 키(Super Key) : 한 릴레이션 내의 특정 투플을 고유하게 식별하는 하나의 애트리뷰트 또는 애트리뷰트들의 집합

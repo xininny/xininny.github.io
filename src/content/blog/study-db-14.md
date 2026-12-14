@@ -4,6 +4,7 @@ description: "트랜잭션의 개요      데이터베이스에서 논리적인 
 pubDate: 2024-06-02
 updatedDate: 2024-12-06
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 트랜잭션(transaction)
@@ -53,11 +54,11 @@ category: "✏️ Study"
             데이터베이스가 불일치 상태를 가질 수 있음
             트랜잭션이 수행한 갱신이 데이터베이스에 일부 반영되었다면 취소해야 함 |
             
-            ![image.png](/images/study-db-14/0175.png)
+            ![image.png](../../assets/study-db-14/0175.png)
             
 - 트랜잭션의 상태
     
-    ![image.png](/images/study-db-14/0176.png)
+    ![image.png](../../assets/study-db-14/0176.png)
     
     - 활동 상태 : 트랜잭션이 수행되기 시작하여 현재 수행 중
     - 부분 완료 상태 : 트랜잭션의 마지막 연산이 실행된 직후 트랜잭션의 수행 결과를 데이터베이스에 
@@ -87,7 +88,7 @@ category: "✏️ Study"
         : 비휘발성 저장 장치를 이용해 데이터 복사본 여러 개를 만드는 방법으로, 어떤 장애가 발생해도 데이터가 손실되지 않고 데이터를 영구적으로 저장할 수 있음
 - 데이터베이스의 저장 연산
     
-    ![image.png](/images/study-db-14/0177.png)
+    ![image.png](../../assets/study-db-14/0177.png)
     
     - Input(B) 연산 : 데이터베이스 항목 B를 포함하고 있는 블록을 주기억장치의 버퍼로 읽어들임
     - Output(A) 연산 : 데이터베이스 항목A를 포함하고 있는 버퍼 블록을 디스크에 기록함
@@ -131,7 +132,7 @@ category: "✏️ Study"
     → 로그에 갱신된 기록이 없으므로 데이터베이스 내용을 원래대로 복귀시킬 수 없음
 - 회복기법
     
-    ![image.png](/images/study-db-14/0178.png)
+    ![image.png](../../assets/study-db-14/0178.png)
     
     - 로그를 사용한 즉시 갱신
         - 트랜잭션이 데이터베이스를 갱신한 사항이 메인 메모리의 버퍼에 유지되다가 트랜잭션이 완료되기 전이라도 디스크의 데이터베이스에 기록될 수 있음
@@ -208,7 +209,7 @@ category: "✏️ Study"
         - 공유 로크(S-lock, Shared lock) : 읽기를 목적으로 데이터 항목에 접근할 때 요청
         - 로크 양립성 행렬
             
-            ![image.png](/images/study-db-14/0179.png)
+            ![image.png](../../assets/study-db-14/0179.png)
             
             공유 로크와 독점 로크가 동시에 걸릴 수 없음
             
@@ -227,15 +228,15 @@ category: "✏️ Study"
             
             로크를 조금씩 해제
             
-            ![image.png](/images/study-db-14/0180.png)
+            ![image.png](../../assets/study-db-14/0180.png)
             
             로크를 한꺼번에 해제
             
-            ![image.png](/images/study-db-14/0181.png)
+            ![image.png](../../assets/study-db-14/0181.png)
             
         - 교착상태(Deadlock) : 두 개 이상의 트랜잭션들이 서로 상대방이 보유하고 있는 로크를 요청하면서 기다리는 상태
             
-            ![image.png](/images/study-db-14/0182.png)
+            ![image.png](../../assets/study-db-14/0182.png)
             
             1. T1이 X에 대해 독점 로크를 요청하여 허가 받음
             2. T2가 Y에 대해 독점 로크를 요청하여 허가 받음

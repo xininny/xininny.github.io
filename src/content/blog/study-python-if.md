@@ -4,6 +4,7 @@ description: "프로그래밍을 하다보면 변수 값을 비교하거나 체�
 pubDate: 2024-02-26
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 프로그래밍을 하다보면 변수 값을 비교하거나 체크할 필요가 있는 경우가 있다.

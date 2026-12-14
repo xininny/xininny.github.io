@@ -4,6 +4,7 @@ description: "파이썬에는 다양한 종류의 함수가 있다."
 pubDate: 2024-02-14
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 파이썬에는 다양한 종류의 함수가 있다.

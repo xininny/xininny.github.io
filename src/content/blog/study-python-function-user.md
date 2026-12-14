@@ -4,6 +4,7 @@ description: "프로그램이 길어지면 관련있는 부분들을 함수로 
 pubDate: 2024-02-28
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 프로그램이 길어지면 관련있는 부분들을 함수로 나누어서 프로그래밍할 필요가 있다.

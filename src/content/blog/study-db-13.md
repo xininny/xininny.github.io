@@ -4,6 +4,7 @@ description: "관계 스킴(Relation Scheme)의 설계 → 관계 모델을 이�
 pubDate: 2024-06-01
 updatedDate: 2024-12-04
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터의 논리적 표현
@@ -50,7 +51,7 @@ category: "✏️ Study"
     3. 분리의 원칙 : 독립적인 관계는 별개의 릴레이션으로 표현 가능, 릴레이션 각각에 대해 독립적 조작이 가능
 - 정규화(Normal Form)의 종류
     
-    ![image.png](/images/study-db-13/0172.png)
+    ![image.png](../../assets/study-db-13/0172.png)
     
     - 제1정규형(1NF) : 모든 도메인이 원자 값(AtomicValue)만으로 된 릴레이션, 모든 속성 값이 하나의 원자 값만 가짐
         - 복합 애트리뷰트 X에 대하여 X → Y가 성립할 때
@@ -85,11 +86,11 @@ category: "✏️ Study"
     
     정규화 과정
     
-    ![image.png](/images/study-db-13/0173.png)
+    ![image.png](../../assets/study-db-13/0173.png)
     
     정규형들간의포함관계
     
-    ![image.png](/images/study-db-13/0174.png)
+    ![image.png](../../assets/study-db-13/0174.png)
     
 - 정규화 : 중복을 제거하기 위해 분해하는 것
     - 단점 : 테이블 수가 많아지면 조건 결합 즉 Join의 부담으로 답은 더 늦게 나올 수 있음

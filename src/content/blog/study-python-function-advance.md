@@ -4,6 +4,7 @@ description: "함수란 우리가 알고있는 개념처럼 주어진 입력(inp
 pubDate: 2024-02-29
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 함수란 우리가 알고있는 개념처럼 주어진 입력(input)에 대해서 의도된 출력(output)를 전달하는 역할을 한다.

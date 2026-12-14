@@ -4,6 +4,7 @@ description: "파이썬에서 집합은 set 키워드를 사용해 만든다."
 pubDate: 2024-02-23
 updatedDate: 2024-11-27
 tags: ["Python"]
+draft: true
 category: "✏️ Study"
 ---
 ## **1. Python에서 집합 만들기**

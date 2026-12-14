@@ -4,6 +4,7 @@ description: "Join : 조인 조건을 사용하여 일치하는 행  Left outer 
 pubDate: 2024-05-28
 updatedDate: 2024-12-26
 tags: ["Database"]
+draft: true
 category: "✏️ Study"
 ---
 ## 1. Inner Join
@@ -195,4 +196,4 @@ category: "✏️ Study"
     - 최적화(Optimization)
     - 평가(Evaluation)
 
-![image.png](/images/study-db-9/0190.png)
+![image.png](../../assets/study-db-9/0190.png)
