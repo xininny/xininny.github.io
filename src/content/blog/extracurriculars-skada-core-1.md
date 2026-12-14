@@ -4,6 +4,7 @@ description: "장애 및 고장을 사전에 예측할 수 있다면, 사전에 
 pubDate: 2024-07-12
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 프로젝트 소개
@@ -13,7 +14,7 @@ category: "🌐 Extracurriculars"
 - 장애 및 고장을 사전에 예측할 수 있다면, 사전에 조치를 취할 수 있음
 - 딥러닝 모델을 이용하여 시계열 데이터의 이상 징후 탐지
 
-![Untitled](/images/extracurriculars-skada-core-1/0067.png)
+![Untitled](../../assets/extracurriculars-skada-core-1/0067.png)
 
 - 실습을 통해 시계열 데이터 다루기
 - Jupyter notebook & Pytorch를 활용하여 실습
@@ -52,7 +53,7 @@ category: "🌐 Extracurriculars"
     - 주어진 데이터 정상 모집단 내의 관측치와 거리가 먼 관측 점
     - 손실 (실측치와 예측치) 값이 임계치를 초과 시 “이상” 이라고 간주
 
-![Untitled](/images/extracurriculars-skada-core-1/0068.png)
+![Untitled](../../assets/extracurriculars-skada-core-1/0068.png)
 
 - 시계열 분석 기반 모델 사용하여 이상 징후 탐지
     - 전통적 통계모델 / 기계학습 / 딥러닝

@@ -4,6 +4,7 @@ description: "시계열 데이터는 연속된 시간 동안 순차적으로 측
 pubDate: 2024-07-04
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 데이터 이해 및 전처리
@@ -16,7 +17,7 @@ category: "🌐 Extracurriculars"
 - 시계열 데이터 예시 : 일년 동안의 기온, 주가, 자연어, 비디오 등
 - 시계열 데이터의 이용
     
-    ![Untitled](/images/extracurriculars-skada-dram-2/0032.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-2/0032.png)
     
     - Many to many : 입력과 출력 모두 시계열
     - One to many : 입력은 시계열 X, 출력은 시계열
@@ -161,7 +162,7 @@ category: "🌐 Extracurriculars"
 - 일반적으로, 머신러닝 모델은 정규화 된 데이터에서 더 잘 학습되는 것으로 알려져 있다.
 - 이 프로젝트에서, 데이터의 각 변수를 표준화 (평균을 뺀 후 표준편차로 나누어 줌) 하여 정규분포를 따르도록 하는 정규화를 수행한다.
     
-    ![Untitled](/images/extracurriculars-skada-dram-2/0033.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-2/0033.png)
     
 - 평균이 0, 표준 편차가 1이 되도록 정규화시킨다.
     

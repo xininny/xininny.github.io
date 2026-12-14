@@ -4,6 +4,7 @@ description: "Prophet은 페이스북에서 공개한 시계열 예측 라이브
 pubDate: 2024-07-16
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## Prophet 모델을 활용한 이상 징후 감지
@@ -13,7 +14,7 @@ category: "🌐 Extracurriculars"
 - Prophet은 페이스북에서 공개한 시계열 예측 라이브러리 (논문:“Forecasting at Scale” [2017, Sean J et. al.])
 - 가법 모형에 기반하여, 고전적인 통계적 기법을 발전 시킨 방법
     
-    ![Untitled](/images/extracurriculars-skada-core-5/0080.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-5/0080.png)
     
 - 기존 시계열 모델을 보완 하기 위하여 탄생
 - 기존 시계열 모델 사용 시 문제점
@@ -25,7 +26,7 @@ category: "🌐 Extracurriculars"
     - 정확도가 높고 예측이 빠름
     - 직관적인 파라미터로 모델 수정이 용이
     
-    ![Untitled](/images/extracurriculars-skada-core-5/0081.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-5/0081.png)
     
 - “Estimation procedures for structural time series models”[1990, Harvey & Peters] 의 소개된 기본 3요소를 따름
     - $g(t)$ : 주기적이지 않은 변화인 트렌드를 나타냄
@@ -49,7 +50,7 @@ category: "🌐 Extracurriculars"
 - Prophet 모델에서 접근 방식
     - ARIMA 모델을 사용하여 이상 징후를 감지한 것과 동일하게 특정 임계 값을 벗어나면 이상치라 정의
         
-        ![Untitled](/images/extracurriculars-skada-core-5/0082.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-5/0082.png)
         
 - 이상 징후 감지 순서
     1. Prophet 을 이용하여 주어진 훈련용 데이터 학습

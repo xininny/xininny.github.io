@@ -4,6 +4,7 @@ description: "SK임직원 15,000명이 수강한 Python 기초, 데이터 분석
 pubDate: 2024-06-04
 updatedDate: 2025-01-28
 tags: ["Accept", "SKADA"]
+draft: true
 category: "💾 Record"
 ---
 ## SK AI Academy
@@ -33,11 +34,11 @@ SK임직원 15,000명이 수강한 Python 기초, 데이터 분석 기초, 머�
 
 문제는 4지선다 10문제와 직접 코딩하는 6문제가 출제되었고, 직접 코딩하는 문제는 처음부터 끝까지 선부를 고치는 것이 아니라 전체 코드에서 고쳐야 하는 부분을 고치는 거였다.
 
-![중급 레벨 테스트 응시 완료.png](/images/record-skada-pass/0063.png)
+![중급 레벨 테스트 응시 완료.png](../../assets/record-skada-pass/0063.png)
 
 ## 합격
 
-![unnamed.jpg](/images/record-skada-pass/0064.png)
+![unnamed.jpg](../../assets/record-skada-pass/0064.png)
 
 자기소개서보다는 코딩 테스트에서 얼마나 맞았는가가 중요한 것 같다.
 

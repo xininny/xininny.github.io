@@ -4,9 +4,10 @@ description: "한 달 조금 넘는 시간동안 참여하게 된 SKADA AI Acade
 pubDate: 2024-08-14
 updatedDate: 2024-12-26
 tags: ["SKADA"]
+draft: true
 category: "💾 Record"
 ---
-![image.png](/images/record-skada-review/0065.png)
+![image.png](../../assets/record-skada-review/0065.png)
 
 한 달 조금 넘는 시간동안 참여하게 된 SKADA AI Academy 중급을 수료했다.
 
@@ -31,7 +32,7 @@ category: "💾 Record"
 
 SK 현업 프로젝트 2개를 참여하고 AI 경연도 참여하면 수료증을 얻을 수 있다.
 
-![Untitled](/images/record-skada-review/0066.png)
+![Untitled](../../assets/record-skada-review/0066.png)
 
 한 달 반동안 수강하기에는 딱 적절했다고 생각한다.
 

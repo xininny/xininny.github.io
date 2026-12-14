@@ -4,6 +4,7 @@ description: "입력 변수와 출력 변수 사이의 관계를 모델링하여
 pubDate: 2024-07-05
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 회귀 분석을 통한 파형 예측
@@ -12,20 +13,20 @@ category: "🌐 Extracurriculars"
 
 - 입력 변수와 출력 변수 사이의 관계를 모델링하여, 입력값에 대한 출력값을 예측하는 일
     
-    ![Untitled](/images/extracurriculars-skada-dram-3/0034.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-3/0034.png)
     
 - X → y로 가는 함수를 F라고 하면 y=F(x)
 - F의 형태에 따라서 모델들이 나뉘게 됨
 - 모델링은 함수 F를 찾는다는 의미
 - 회귀의 기본 원칙은 잔차 (residual error)를 최소화 하는 것
     
-    ![Untitled](/images/extracurriculars-skada-dram-3/0035.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-3/0035.png)
     
 - 잔차를 무조건 최소화 하면 좋은가? → No
 - 학습용 데이터로 훈련해 테스트용 데이터에 적용
     - 학습 데이터에 과도하게 적합 된 회귀 모델 (과적합)은 일반화가 어려움
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0036.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0036.png)
         
 
 ### 회귀 모델
@@ -44,7 +45,7 @@ category: "🌐 Extracurriculars"
     $Y = β_3X^3 +  β_2X^2 + β_1X + β_0$
     …
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0037.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0037.png)
         
         - 파란색 점들이 training set의 점
         - 학습을 시킴으로써 찾아낸 모델은 빨간색
@@ -123,7 +124,7 @@ $RSS + \lambda \sum |i|$
 
 - MLP는 가장 단순한 형태의 신경망 모델
     
-    ![Untitled](/images/extracurriculars-skada-dram-3/0038.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-3/0038.png)
     
     - 레이어 사이의 계수들($w_{i,j,k}$)이 학습 계수
     - $w_{i,j,k}$에서 i, j는 시작과 끝 레이어의 뉴런의 index, k는 레이어의 index
@@ -137,7 +138,7 @@ $RSS + \lambda \sum |i|$
 - 손실함수를 각 학습 계수로 편미분하여, 손실값이 작아지는 방향으로 학습 계수를 점차적으로 이동시킴
 - 역전파 (back propagation)를 이용하여 각 학습 계수의 편미분 값 계산
     
-    ![Untitled](/images/extracurriculars-skada-dram-3/0039.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-3/0039.png)
     
 - 역전파 알고리즘
     
@@ -154,19 +155,19 @@ $RSS + \lambda \sum |i|$
     - 학습 계수 갱신 : w를 업데이트
     - Forward pass
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0040.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0040.png)
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0041.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0041.png)
         
     - 에러 계산
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0042.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0042.png)
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0043.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0043.png)
         
     - 학습 계수 갱신
         
-        ![Untitled](/images/extracurriculars-skada-dram-3/0044.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-3/0044.png)
         
     - learning rate가 너무 커도 좋지 않다.
 - Scikit-learn 패키지로 쉽게 구현 가능

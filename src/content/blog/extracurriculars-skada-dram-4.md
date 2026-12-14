@@ -4,6 +4,7 @@ description: "일반적인 회귀 모델은 데이터가 서로 독립적이라 
 pubDate: 2024-07-08
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 시계열 모델을 통한 파형 예측
@@ -14,7 +15,7 @@ category: "🌐 Extracurriculars"
 - 시계열 데이터는 데이터 간의 시간적 상관 관계를 가짐
     - 시계열 모델은 데이터 간의 시간적 패턴을 모델링 가능
     
-    ![Untitled](/images/extracurriculars-skada-dram-4/0045.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-4/0045.png)
     
 
 ### Recurrent neural network (RNN)
@@ -24,7 +25,7 @@ category: "🌐 Extracurriculars"
     - $h_i = A(h_{i-1}, X_i)$
 - 즉, $h_i$는 i시간 동안의 입력값의 패턴 정보를 가지게 되고, 최종 출력 $h_t$는 연속된 데이터의 시간적 패턴을 모델링할 수 있다.
     
-    ![Untitled](/images/extracurriculars-skada-dram-4/0046.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-4/0046.png)
     
 
 ### RNN 모델의 구현
@@ -39,14 +40,14 @@ category: "🌐 Extracurriculars"
 - Window size는 하나의 data sequence를 구성하는 시간별 데이터의 개수이다.
 - $h_t$를 통해서 Y를 만들고자 하는게 프로젝트 목표
     
-    ![Untitled](/images/extracurriculars-skada-dram-4/0047.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-4/0047.png)
     
 - 따라서, 읽어온 데이터를 적절히 전처리해주어야 함.
     - Window size를 조절하여 sequence의 길이를 조절함.
     - Interval을 조절하여 window 내 데이터 사이 시간 간격을 조절함. (공식 명칭 X)
     - Stride를 조절하여 window 간의 시간 간격을 조절함. (공식 명칭 X)
     
-    ![Untitled](/images/extracurriculars-skada-dram-4/0048.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-4/0048.png)
     
 - 코드 예제
     
@@ -128,7 +129,7 @@ category: "🌐 Extracurriculars"
 - 3개의 Gate
     - Forget gate / Input gate / Output gate
 
-![Untitled](/images/extracurriculars-skada-dram-4/0049.png)
+![Untitled](../../assets/extracurriculars-skada-dram-4/0049.png)
 
 - Forget gate
     - $F_{t-1} = C_{t-1} \times sigmoid(f_1(X_t, h_{t-1})), f_1 :$  MLP, $\times$ : element-wise multiplication
@@ -170,7 +171,7 @@ category: "🌐 Extracurriculars"
 - LSTM의 3개 gate를 2개로 줄임.
     - Reset gate / Update gate
         
-        ![Untitled](/images/extracurriculars-skada-dram-4/0050.png)
+        ![Untitled](../../assets/extracurriculars-skada-dram-4/0050.png)
         
 
 ### GRU의 구조
@@ -196,7 +197,7 @@ category: "🌐 Extracurriculars"
 - 비슷한 parameter 수로 설정한 GRU와 LSTM의 성능은 학습 데이터에 따라 상이하다.
     - GRU가 좋을 경우도 있고, LSTM이 좋을 경우도 있다.
     
-    ![Untitled](/images/extracurriculars-skada-dram-4/0051.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-4/0051.png)
     
 
 ### GRU 모델의 구현

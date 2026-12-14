@@ -4,6 +4,7 @@ description: "오토인코더      대표적인 비지도 딥러닝 모델      
 pubDate: 2024-07-18
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## AutoEncoder 모델을 활용한 이상 징후 감지
@@ -14,7 +15,7 @@ category: "🌐 Extracurriculars"
     - 대표적인 비지도 딥러닝 모델
     - 데이터에 인코딩 된 표현을 학습한 다음 후 학습 된 인코딩 표현에서 입력 데이터를 가능한 가깝게 생성하는 것을 목표
         
-        ![Untitled](/images/extracurriculars-skada-core-7/0091.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-7/0091.png)
         
 - 오토인코더 구성
     - 인코더 : 데이터를 저차원의 공간으로 축소하는, 입력을 내부 표현으로 변환
@@ -24,7 +25,7 @@ category: "🌐 Extracurriculars"
     - 손실함수로 MSE(mean-squared error), MAE(mean-average error) 등을 사용
     - 학습하는 과정 속에서 Latent variable은 핵심적인 특성을 학습
         
-        ![Untitled](/images/extracurriculars-skada-core-7/0092.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-7/0092.png)
         
 
 ### 오토인코더를 활용한 이상 징후 감지
@@ -38,7 +39,7 @@ category: "🌐 Extracurriculars"
         - 예) 8일치 데이터에 대해 타임스탬프를 4일로 설정
         기본 (8,1) 형태의 데이터를 윈도우를 적용하여 (5,4,1) 로 변경
             
-            ![Untitled](/images/extracurriculars-skada-core-7/0093.png)
+            ![Untitled](../../assets/extracurriculars-skada-core-7/0093.png)
             
     4. 모델 설정
     5. 임계 값에 대한 이상치 판단

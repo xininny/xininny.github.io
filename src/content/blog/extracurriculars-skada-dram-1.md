@@ -4,6 +4,7 @@ description: "회로에 인가한 입력 전압 파형(picosecond  단위)으로
 pubDate: 2024-07-03
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 프로젝트 소개
@@ -14,7 +15,7 @@ category: "🌐 Extracurriculars"
 - 일반적으로 Buffer 회로 시뮬레이션을 통해 출력 파형의 특성을 확인하지만, 실험 자원이나 시간 제약으로 인해 대량의 데이터를 처리하기에 어려움이 있음
 - 딥러닝을 이용해 시계열 데이터의 회귀 모델을 학습해, 대량의 데이터를 효율적으로 처리 가능
 
-![Untitled](/images/extracurriculars-skada-dram-1/0031.png)
+![Untitled](../../assets/extracurriculars-skada-dram-1/0031.png)
 
 ### 사용하는 전압 파형 데이터 소개
 

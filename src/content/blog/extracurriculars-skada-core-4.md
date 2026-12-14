@@ -4,6 +4,7 @@ description: "ARIMA모형은 과거의 관측 값과 오차를 사용하여 현�
 pubDate: 2024-07-15
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## ARIMA 모델을 활용한 이상 징후 감지
@@ -48,7 +49,7 @@ category: "🌐 Extracurriculars"
     - ACF : 전체적으로 양의 상관관계를 가지고 있으며, 시차가 2일 때 0에 접근 하므로 q=2로 설정
     - PACF : 시차가 1일 때 0에 근접하므로 p=1로 설정
         
-        ![Untitled](/images/extracurriculars-skada-core-4/0075.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-4/0075.png)
         
 
 ### ARIMA 모델을 통한 이상 징후 감지
@@ -56,11 +57,11 @@ category: "🌐 Extracurriculars"
 - 시계열 데이터의 이상 징후
     - 정상일때와는 다른 데이터의 형태이나 관측 값이 비정상적으로 크거나 작을 경우
         
-        ![Untitled](/images/extracurriculars-skada-core-4/0076.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-4/0076.png)
         
 - 이상 징후 감지 유형
     
-    ![Untitled](/images/extracurriculars-skada-core-4/0077.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-4/0077.png)
     
 - Unsupervised learning을 이용한 이상 징후 감지
     - 주어진 MME 데이터는 학습 데이터에 정상, 비정상 데이터의 라벨링이 안되어 있음
@@ -77,7 +78,7 @@ category: "🌐 Extracurriculars"
         data_indices = np.where(squared_errors >= threshold)
         ```
         
-        ![Untitled](/images/extracurriculars-skada-core-4/0078.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-4/0078.png)
         
 - 이상 징후 감지 순서
     1. 정상성 검증
@@ -86,7 +87,7 @@ category: "🌐 Extracurriculars"
         I. 모든 p, d, q 조합으로 ARIMA를 학습 시키고 AIC 값을 리턴
         II. AIC 값이 제일 작은 (p, d, q)을 최적의 파라미터로 설정
         
-        ![Untitled](/images/extracurriculars-skada-core-4/0079.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-4/0079.png)
         
     3. 최적의 파라미터로 ARIMA 학습
     4. 특정 임계 값 이상인 값에 대해 이상치로 판단

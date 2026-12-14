@@ -4,6 +4,7 @@ description: "RNN (순환신경망)      반복적이고 순차적인 데이터 
 pubDate: 2024-07-17
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## LSTM 모델을 활용한 이상 징후 감지
@@ -14,7 +15,7 @@ category: "🌐 Extracurriculars"
     - 반복적이고 순차적인 데이터 학습에 특화된 인공신경망의 한 종류
     - 순환구조를 이용하여 과거의 학습을 가중치를 통해 현재 학습에 반영
         
-        ![Untitled](/images/extracurriculars-skada-core-6/0083.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-6/0083.png)
         
 - RNN(순환신경망) 과 CNN(합성곱신경망)
     
@@ -31,29 +32,29 @@ category: "🌐 Extracurriculars"
     - 시퀀스 길이에 관계없이 인풋과 아웃풋을 받아들일 수 있는 네트워크 구조
     - 테스크에 맞게끔 다양하고 유연하게 구조를 만들 수 있음
         
-        ![Untitled](/images/extracurriculars-skada-core-6/0084.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-6/0084.png)
         
 - Many-to-many : 과거 X일의 가격을 사용하여 미래 Y일의 가격을 예측
     - 5일 데이터로 다음 2일 가격 예측
     - 단일변수 : 예측 변수는 “value“ 하나
     - 타임스템프 : 5
         
-        ![Untitled](/images/extracurriculars-skada-core-6/0085.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-6/0085.png)
         
 - Many-to-one : 과거 X일의 가격을 사용하여 미래 1일의 가격을 예측
     
-    ![Untitled](/images/extracurriculars-skada-core-6/0086.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-6/0086.png)
     
 - LSTM 과 GRU
     - 기울기 소실 gradient vanishing 문제
         - RNN은 관련 정보와 그 정보를 사용하는 지점 사이 거리가 멀 경우 역전파시 미분 값이 점차 줄어 학습능력이 크게 저하 됨
             
-            ![Untitled](/images/extracurriculars-skada-core-6/0087.png)
+            ![Untitled](../../assets/extracurriculars-skada-core-6/0087.png)
             
     - LSTM 구조 : 기울기 소실 gradient vanishing 문제를 해결하기 위해 RNN의 hidden-state에 cell-state를 추가
     - LSTM 구성 요소 4개 : input gates, forget gate, cell state, output gate
         
-        ![Untitled](/images/extracurriculars-skada-core-6/0088.png)
+        ![Untitled](../../assets/extracurriculars-skada-core-6/0088.png)
         
     - LSTM 구조와 RNN 구조 모델 비교
         - 기본 RNN 구조
@@ -103,7 +104,7 @@ category: "🌐 Extracurriculars"
         - RNN 의 input gate와 forget gate → Reset gate
         - RNN 의 out gate → update gate
             
-            ![Untitled](/images/extracurriculars-skada-core-6/0089.png)
+            ![Untitled](../../assets/extracurriculars-skada-core-6/0089.png)
             
 - 단일 변수로 학습
     - 하나의 변수로 이루어져 있는 데이터
@@ -131,7 +132,7 @@ category: "🌐 Extracurriculars"
         - 데이터 표준화 : 데이터가 표준정규분포의 속성을 갖도록 피처를 재조정 하는 것
             - 표준 정규화는 평균 0, 분산 1로 조정
                 
-                ![Untitled](/images/extracurriculars-skada-core-6/0090.png)
+                ![Untitled](../../assets/extracurriculars-skada-core-6/0090.png)
                 
     3. Multivariate LSTM을 이용하여 주어진 데이터 학습 및 이상치 탐지
         - 데이터의 입력 너비 조절(Time step 3으로 설정)

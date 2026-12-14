@@ -4,6 +4,7 @@ description: "Sequence 를 다른 sequence 로 바꾸어 주는 모델      E.g.
 pubDate: 2024-07-09
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## Transformer 모델을 통한 파형 예측
@@ -19,7 +20,7 @@ category: "🌐 Extracurriculars"
     - Context vector 의 크기는 고정
     - Sequence가 길어지면 정보 손실이 발생
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0052.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0052.png)
     
 
 ### Attention
@@ -27,7 +28,7 @@ category: "🌐 Extracurriculars"
 - 특정 출력값을 만들어내기 위해 입력값 중 관련 있는 부분을 더 집중
     - E.g.,) 나는 학교에 간다 → I go to school
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0053.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0053.png)
     
 - RNN 기반 Attention mechanism의 문제점
     - 병렬 처리 불가능
@@ -40,14 +41,14 @@ category: "🌐 Extracurriculars"
 - RNN 기반 Seq2Seq 모델과 다르게 데이터를 병렬적으로 처리 가능
     - Positional encoding 이용
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0054.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0054.png)
     
 
 ### Positional Encoding
 
 - 입력 데이터의 순서 (pos) 를 데이터에 반영하여 모델에 입력
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0055.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0055.png)
     
 - 짝수 번째 차원 (2ㅑ)은 sin을,	홀수 번째 차원 (2i + 1)은 cos을 적용
     - $PE(pos, 2i) = sin({pos \over 10000^d {2i\over model}})$
@@ -57,7 +58,7 @@ category: "🌐 Extracurriculars"
 
 - 입력 순서의 low frequency ~ high frequency 까지 정보를 모두 모델링
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0056.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0056.png)
     
 
 ### Attention의 종류
@@ -67,16 +68,16 @@ category: "🌐 Extracurriculars"
         - Encoder self-attention
         - Masked decoder self-attention
             
-            ![Untitled](/images/extracurriculars-skada-dram-5/0057.png)
+            ![Untitled](../../assets/extracurriculars-skada-dram-5/0057.png)
             
 - Cross-Attention
     - 입력값과 출력값 간에 attention 수행
         - Encoder-Decoder attention
             
-            ![Untitled](/images/extracurriculars-skada-dram-5/0058.png)
+            ![Untitled](../../assets/extracurriculars-skada-dram-5/0058.png)
             
 
-![Untitled](/images/extracurriculars-skada-dram-5/0059.png)
+![Untitled](../../assets/extracurriculars-skada-dram-5/0059.png)
 
 ### Multi-Head Attention
 
@@ -84,21 +85,21 @@ category: "🌐 Extracurriculars"
 - Value, Key, Query 를 N 개의 각각 다른 matrix로 곱하여 서로 다른 N 개의 Value, Key, Query 생성 후 개별적으로 Attention 수행
 - 마지막에 N 개의 state 를 concatenate 한 후 matrix 연산을 이용하여 linear transform 한 후 최종 context vector 계산
 
-![Untitled](/images/extracurriculars-skada-dram-5/0060.png)
+![Untitled](../../assets/extracurriculars-skada-dram-5/0060.png)
 
 ### Add & Norm
 
 - Multi-Head attention 을 통해 계산한 context vector 와 입력값을 단순히 더한 후 normalization 수행
 - ResNet 의 residual connection 의 개념과 유사
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0061.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0061.png)
     
 
 ### Feed Forward
 
 - 두 개의 layer 로 구성된 Multi layer perceptron network
     
-    ![Untitled](/images/extracurriculars-skada-dram-5/0062.png)
+    ![Untitled](../../assets/extracurriculars-skada-dram-5/0062.png)
     
 
 ### Transformer 모델의 구현

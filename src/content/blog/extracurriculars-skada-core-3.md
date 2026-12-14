@@ -4,6 +4,7 @@ description: "시간에 따라 전개되는 특성과 변동주기에 따라 변
 pubDate: 2024-07-14
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 시계열 데이터 변환
@@ -24,12 +25,12 @@ category: "🌐 Extracurriculars"
     - 불규칙 변동 : 사전적으로 예상할 수 없는 특수한 사건에 의해 야기 되는 변동
     Ex) 지진, 전쟁, 홍수, 파업
     
-    ![Untitled](/images/extracurriculars-skada-core-3/0070.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-3/0070.png)
     
 - 앞서 설명한 시계열의 구성 성분들이 복합적으로 존재 가능
 - 시계열 분해법을 통하여 체계적 성분과 불규칙적인 성분으로 분리
     
-    ![Untitled](/images/extracurriculars-skada-core-3/0071.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-3/0071.png)
     
 - 시계열 모형 : 성분들의 결합방식에 따라 다음과 같은 두가지 형태의 모형을 가정
     1. 가법 모형(addictive model) : 구성요소 간 독립적임을 가정하여 각 구성요소를 더하는 모형
@@ -37,11 +38,11 @@ category: "🌐 Extracurriculars"
     2. 승법 모형(multiplicative model) : 구성요소들이 독립적이지 않고 상호작용 한다고 가정하여 구성요소 간 곱해주는 모형
     : 시계열의 수준에 따라 진폭이 달라질 때 사용
     
-    ![Untitled](/images/extracurriculars-skada-core-3/0072.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-3/0072.png)
     
 - 전통적 통계모델을 사용한 시계열 분석 절차는 다음과 같음
     
-    ![Untitled](/images/extracurriculars-skada-core-3/0073.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-3/0073.png)
     
 
 ### 시계열 데이터 변환
@@ -58,7 +59,7 @@ category: "🌐 Extracurriculars"
     - 변동폭이 일정하지 않은 경우 → 로그 변환
     - 추세, 계절성이 존재하는 경우 → 차분 (단, 1차 차분으로 정상성을 띄지 않으면, 차분을 반복)
     
-    ![Untitled](/images/extracurriculars-skada-core-3/0074.png)
+    ![Untitled](../../assets/extracurriculars-skada-core-3/0074.png)
     
     - a)는 비정상성을 가진 시계열이며, 시간에 따라 변동폭이 일정하지 않다.
     - 로그변환시 b)와 같이 변동폭이 일정 해지고, 차분을 하면 c)와 같이 평균이 일정한 시계열로 변환된다.

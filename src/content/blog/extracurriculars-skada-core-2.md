@@ -4,6 +4,7 @@ description: "Series : 1차원 데이터 구조, 모든 타입의 데이터를 �
 pubDate: 2024-07-13
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
+draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 데이터 재구조화
@@ -111,7 +112,7 @@ category: "🌐 Extracurriculars"
         - 다항 보간법: 선형 보간법을 일반화한 것으로, 더 높은 차수의 다항식 함수를 사용해서 보간하는 방법
         - Ex) polynomial, spline ..
             
-            ![Untitled](/images/extracurriculars-skada-core-2/0069.png)
+            ![Untitled](../../assets/extracurriculars-skada-core-2/0069.png)
             
             ```python
             df.interpolate(method='linear') # 선형
