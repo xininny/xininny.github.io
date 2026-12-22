@@ -4,7 +4,6 @@ description: "일반적인 회귀 모델은 데이터가 서로 독립적이라 
 pubDate: 2024-07-08
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 시계열 모델을 통한 파형 예측

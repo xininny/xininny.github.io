@@ -4,7 +4,6 @@ description: "관계 스킴(Relation Scheme)의 설계 → 관계 모델을 이�
 pubDate: 2024-06-01
 updatedDate: 2024-12-04
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터의 논리적 표현

@@ -4,7 +4,6 @@ description: "파일시스템의문제점      데이터 중복성 : 한 시스�
 pubDate: 2024-05-21
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. DBMS의 발전 배경

@@ -4,7 +4,6 @@ description: "시계열 데이터는 연속된 시간 동안 순차적으로 측
 pubDate: 2024-07-04
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 데이터 이해 및 전처리

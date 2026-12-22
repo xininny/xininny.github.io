@@ -4,7 +4,6 @@ description: "Sequence 를 다른 sequence 로 바꾸어 주는 모델      E.g.
 pubDate: 2024-07-09
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## Transformer 모델을 통한 파형 예측

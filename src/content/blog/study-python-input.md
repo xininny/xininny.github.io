@@ -4,7 +4,6 @@ description: "print( ) 함수와 input( ) 함수를 연속해서 사용함으로
 pubDate: 2024-02-16
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 ## **input 함수**

@@ -4,7 +4,6 @@ description: "사용자의 요구사항(Requirements)으로부터 현실 세계�
 pubDate: 2024-05-31
 updatedDate: 2024-12-02
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터베이스 설계 정의

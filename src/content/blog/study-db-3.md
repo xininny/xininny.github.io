@@ -4,7 +4,6 @@ description: "Relation : Schema, Instance      Schema : 속성의 이름, 타입
 pubDate: 2024-05-22
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 관계 데이터 모델

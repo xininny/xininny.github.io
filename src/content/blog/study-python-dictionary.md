@@ -4,7 +4,6 @@ description: "딕셔너리는 Key와 Value를 한 쌍으로 가지는 자료형�
 pubDate: 2024-02-21
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 ## **Dictionary 자료형**

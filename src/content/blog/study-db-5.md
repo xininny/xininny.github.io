@@ -4,7 +4,6 @@ description: "쿼리는 관계 인스턴스에 적용되며 쿼리 결과도 관
 pubDate: 2024-05-24
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 관계 대수 개념

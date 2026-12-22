@@ -4,7 +4,6 @@ description: "SK임직원 15,000명이 수강한 Python 기초, 데이터 분석
 pubDate: 2024-06-04
 updatedDate: 2025-01-28
 tags: ["Accept", "SKADA"]
-draft: true
 category: "💾 Record"
 ---
 ## SK AI Academy

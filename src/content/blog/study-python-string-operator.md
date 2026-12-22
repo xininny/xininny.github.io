@@ -4,7 +4,6 @@ description: "문자열 연산은 리스트 연산과 유사하다."
 pubDate: 2024-02-25
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 문자열 연산은 리스트 연산과 유사하다.

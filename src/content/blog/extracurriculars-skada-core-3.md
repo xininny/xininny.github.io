@@ -4,7 +4,6 @@ description: "시간에 따라 전개되는 특성과 변동주기에 따라 변
 pubDate: 2024-07-14
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 시계열 데이터 변환

@@ -4,7 +4,6 @@ description: "데이터베이스에 저장된 데이터(조직 내에 여러 사
 pubDate: 2024-05-29
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터베이스 보안

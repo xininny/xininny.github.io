@@ -4,7 +4,6 @@ description: "Prophet은 페이스북에서 공개한 시계열 예측 라이브
 pubDate: 2024-07-16
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## Prophet 모델을 활용한 이상 징후 감지

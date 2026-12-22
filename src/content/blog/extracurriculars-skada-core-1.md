@@ -4,7 +4,6 @@ description: "장애 및 고장을 사전에 예측할 수 있다면, 사전에 
 pubDate: 2024-07-12
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 프로젝트 소개

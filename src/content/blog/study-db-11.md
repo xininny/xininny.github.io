@@ -4,7 +4,6 @@ description: "데이터 모델 : 데이터를 설명하기 위한 개념 모음 
 pubDate: 2024-05-30
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터베이스와 현실 설계

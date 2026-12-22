@@ -4,7 +4,6 @@ description: "트랜잭션의 개요      데이터베이스에서 논리적인 
 pubDate: 2024-06-02
 updatedDate: 2024-12-06
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 트랜잭션(transaction)

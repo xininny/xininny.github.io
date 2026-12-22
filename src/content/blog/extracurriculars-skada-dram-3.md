@@ -4,7 +4,6 @@ description: "입력 변수와 출력 변수 사이의 관계를 모델링하여
 pubDate: 2024-07-05
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 회귀 분석을 통한 파형 예측

@@ -4,7 +4,6 @@ description: "산술 연산자는 가장 기본적인 연산자다."
 pubDate: 2024-02-17
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 ## **1. 산술 연산자**

@@ -4,7 +4,6 @@ description: "한 달 조금 넘는 시간동안 참여하게 된 SKADA AI Acade
 pubDate: 2024-08-14
 updatedDate: 2024-12-26
 tags: ["SKADA"]
-draft: true
 category: "💾 Record"
 ---
 ![image.png](../../assets/record-skada-review/0065.png)

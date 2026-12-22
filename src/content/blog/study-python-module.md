@@ -4,7 +4,6 @@ description: "함수들이 뭉쳐진 하나의 .py 파일 안에 이루어진 �
 pubDate: 2024-03-02
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 함수들이 뭉쳐진 하나의 .py 파일 안에 이루어진 것을 모듈이라고 한다.

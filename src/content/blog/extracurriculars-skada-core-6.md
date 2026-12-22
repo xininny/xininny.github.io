@@ -4,7 +4,6 @@ description: "RNN (순환신경망)      반복적이고 순차적인 데이터 
 pubDate: 2024-07-17
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## LSTM 모델을 활용한 이상 징후 감지

@@ -4,7 +4,6 @@ description: "필요성      빅데이터, 사물 인터넷, 인공지능 : 4차
 pubDate: 2024-06-03
 updatedDate: 2024-12-06
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 데이터 과학의 필요성과 개념

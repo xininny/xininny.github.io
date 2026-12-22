@@ -4,7 +4,6 @@ description: "데이터 : 현실 세계로부터 관찰이나 측정을 통해�
 pubDate: 2024-05-20
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. 정보 시스템

@@ -4,7 +4,6 @@ description: "새로운 정보가 있을 때마다 변수를 새로 생성하는
 pubDate: 2024-02-20
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 새로운 정보가 있을 때마다 변수를 새로 생성하는 대신,

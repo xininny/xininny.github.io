@@ -4,7 +4,6 @@ description: "Rename (ρ)      관계 대수식의 결과에 이름을 붙일 �
 pubDate: 2024-05-25
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 부가적인 관계 대수 연산

@@ -4,7 +4,6 @@ description: "Join : 조인 조건을 사용하여 일치하는 행  Left outer 
 pubDate: 2024-05-28
 updatedDate: 2024-12-26
 tags: ["Database"]
-draft: true
 category: "✏️ Study"
 ---
 ## 1. Inner Join

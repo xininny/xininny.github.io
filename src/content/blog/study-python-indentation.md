@@ -4,7 +4,6 @@ description: "파이썬 언어는 왼쪽으로 맞추지 않으면 에러가 발
 pubDate: 2024-02-18
 updatedDate: 2024-11-27
 tags: ["Python"]
-draft: true
 category: "✏️ Study"
 ---
 ## **들여쓰기**

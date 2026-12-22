@@ -4,7 +4,6 @@ description: "회로에 인가한 입력 전압 파형(picosecond  단위)으로
 pubDate: 2024-07-03
 updatedDate: 2024-12-26
 tags: ["AI", "DL", "ML", "SKADA"]
-draft: true
 category: "🌐 Extracurriculars"
 ---
 ## 프로젝트 소개
