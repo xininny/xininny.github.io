@@ -52,10 +52,10 @@ const research: {
 		period: 'Aug 2025 – Oct 2026',
 		title: 'PinPoint',
 		subtitle: 'Localizing vulnerabilities under function inlining',
-		badges: ['ACSAC 2026', 'First author'],
+		badges: ['ACSAC 2026', '1st author'],
 		tech: ['Binary Analysis', 'Code Similarity'],
 		links: [
-			{ label: 'Paper', href: '/publications' },
+			{ label: 'Paper', href: '/papers/PinPoint_ACSAC26.pdf' },
 			{ label: 'Website', href: 'https://pinpoint-inlining.vercel.app/' },
 		],
 	},
@@ -70,7 +70,7 @@ const research: {
 		period: 'Jul 2024 – Oct 2025',
 		title: 'A Decade-long Landscape of APTs',
 		subtitle: 'LLM-based analysis of threat reports',
-		badges: ['ACM CCS 2025', 'Distinguished Paper', 'Second author'],
+		badges: ['ACM CCS 2025', 'Distinguished Paper', '2nd author'],
 		tech: ['GPT-4', 'Threat Intelligence', 'React', 'Flask'],
 		links: [
 			{ label: 'Paper', href: 'https://dl.acm.org/doi/10.1145/3719027.3765085' },
@@ -136,7 +136,7 @@ const activities = [
 	{ period: 'Feb 2021', title: 'Samsung Life SFP Financial Academy' },
 ];
 
-const isExternal = (href: string) => href.startsWith('http');
+const isExternal = (href: string) => href.startsWith('http') || href.endsWith('.pdf');
 ---
 
 <PageLayout title={`About · ${SITE_TITLE}`} description="Mijin Jeon, Security Engineer">
